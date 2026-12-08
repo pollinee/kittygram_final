@@ -1,0 +1,6 @@
+[tool.ruff]
+line-length = 79
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+ignore = ["EXE002"]
